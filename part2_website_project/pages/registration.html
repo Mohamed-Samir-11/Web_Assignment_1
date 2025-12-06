@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Mohamed">
+    <title>Registration - EduConnect</title>
+</head>
+
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <a>
+            <img src="../images/logo.png" alt="EduConnect Logo" width="200" height="120">      
+        </a>
+        
+        <h1>EduConnect University</h1>
+        <!-- Main Navigation (Relative Paths '../') -->
+        <nav aria-label="Main Navigation">
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="course-catalog.html">Course Catalog</a></li>
+                <li><a href="student-dashboard.html">Student Dashboard</a></li>
+                <li><a href="registration.html">Registration</a></li>
+                <li><a href="contact.html">Contact Me</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <hr>
+
+    <!-- Breadcrumb Navigation -->
+    <nav aria-label="Breadcrumb">
+        <p>
+            <a href="../index.html">Home</a> &gt; <span>Registration</span>
+        </p>
+    </nav>
+
+    <hr>
+
+    <!-- Main Content -->
+    <main>
+        <h2>Student Course Registration</h2>
+        <p>Please fill out the form below to register for the upcoming semester.</p>
+
+        <!-- Registration Form -->
+        <form action="thank.html" method="get">
+
+            <!-- Student ID: 9 digits exactly -->
+            <fieldset>
+                <legend>Account Information</legend>
+
+                <p>
+                    <label for="student-id">Student ID (9 Digits):</label><br>
+                    <input type="text" id="student-id" name="student_id" pattern="[0-9]{9}"
+                        title="Please enter exactly 9 digits." required>
+                </p>
+
+                <p>
+                    <label for="password">Password (Min 8 chars):</label><br>
+                    <input type="password" id="password" name="password" minlength="8" required>
+                </p>
+            </fieldset>
+
+            <br>
+
+            <!-- Personal Information -->
+            <fieldset>
+                <legend>Personal Details</legend>
+
+                <p>
+                    <label for="full-name">Full Name:</label><br>
+                    <input type="text" id="full-name" name="full_name" required>
+                </p>
+
+                <p>
+                    <label for="dob">Date of Birth (Must be 18+):</label><br>
+                    <!-- Max date set to 2007-01-01 to ensure 18 years old by 2025 -->
+                    <input type="date" id="dob" name="dob" max="2007-01-01" required>
+                </p>
+
+                <p>
+                    <label for="email">Email Address:</label><br>
+                    <input type="email" id="email" name="email" required>
+                </p>
+            </fieldset>
+
+            <br>
+
+            <!-- Academic Preferences -->
+            <fieldset>
+                <legend>Academic Information</legend>
+
+                <p>
+                    <label for="major">Select Major:</label><br>
+                    <select id="major" name="major" required>
+                        <option value="">-- Select a Major --</option>
+
+                        <optgroup label="Engineering">
+                            <option value="cs">Computer Science</option>
+                            <option value="mech">Mechanical Engineering</option>
+                            <option value="civil">Civil Engineering</option>
+                        </optgroup>
+
+                        <optgroup label="Business">
+                            <option value="mgmt">Business Management</option>
+                            <option value="fin">Finance</option>
+                            <option value="mkt">Marketing</option>
+                        </optgroup>
+
+                        <optgroup label="Science">
+                            <option value="bio">Biology</option>
+                            <option value="chem">Chemistry</option>
+                            <option value="phy">Physics</option>
+                        </optgroup>
+                    </select>
+                </p>
+
+                <p>
+                    <span id="interests-label">Areas of Interest:</span><br>
+                    <input type="checkbox" id="int-ai" name="interests" value="ai" aria-labelledby="interests-label">
+                    <label for="int-ai">Artificial Intelligence</label><br>
+
+                    <input type="checkbox" id="int-sports" name="interests" value="sports"
+                        aria-labelledby="interests-label">
+                    <label for="int-sports">University Sports</label><br>
+
+                    <input type="checkbox" id="int-research" name="interests" value="research"
+                        aria-labelledby="interests-label">
+                    <label for="int-research">Academic Research</label><br>
+
+                    <input type="checkbox" id="int-arts" name="interests" value="arts"
+                        aria-labelledby="interests-label">
+                    <label for="int-arts">Arts &amp; Culture</label>
+                </p>
+            </fieldset>
+
+            <br>
+
+            <!-- Form Actions -->
+            <p>
+                <button type="submit">Register Now</button>
+                <button type="reset">Clear Form</button>
+                <button type="button" onclick="alert('Draft saved locally!')">Save Draft</button>
+            </p>
+
+        </form>
+    </main>
+
+    <hr>
+
+    <!-- Footer -->
+    <footer>
+        <p>
+            Last Updated: <time datetime="2025-12-02">December 1, 2025</time>
+        </p>
+        <p>&copy; 2025 EduConnect University. All rights reserved.</p>
+
+        <nav aria-label="Social Media Links">
+            <ul>
+                <li><a href="https://twitter.com" target="_blank" rel="noopener noreferrer">Twitter</a></li>
+                <li><a href="https://facebook.com" target="_blank" rel="noopener noreferrer">Facebook</a></li>
+                <li><a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+            </ul>
+        </nav>
+    </footer>
+
+</body>
+
+</html>

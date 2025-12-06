@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Mohamed">
+    <title>Course Catalog - EduConnect</title>
+</head>
+
+<body>
+
+    <!--  Header & Navigation Bar  -->
+    <header>
+        <a>
+            <img src="../images/logo.png" alt="EduConnect Logo" width="200" height="120">      
+        </a>
+        <h1>EduConnect University</h1>
+        <nav aria-label="Main Navigation">
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="course-catalog.html">Course Catalog</a></li>
+                <li><a href="student-dashboard.html">Student Dashboard</a></li>
+                <li><a href="registration.html">Registration</a></li>
+                <li><a href="contact.html">Contact Me</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <hr>
+
+    <!--  Breadcrumb Navigation  -->
+    <nav aria-label="Breadcrumb">
+        <p>
+            <a href="../index.html">Home</a> &gt; <span>Course Catalog</span>
+        </p>
+    </nav>
+
+    <hr>
+
+    <!--  Page Layout (Sidebar + Main Content)  -->
+    <div>
+
+        <!--  Sidebar Filters  -->
+        <aside>
+            <h3>Filter Courses</h3>
+
+            <form action="#" method="get">
+
+                <!--  Course Category Filter  -->
+                <fieldset>
+                    <legend>Category</legend>
+                    <input type="checkbox" id="cat-sci" name="category" value="science">
+                    <label for="cat-sci">Science</label><br>
+
+                    <input type="checkbox" id="cat-art" name="category" value="arts">
+                    <label for="cat-art">Arts</label><br>
+
+                    <input type="checkbox" id="cat-eng" name="category" value="engineering">
+                    <label for="cat-eng">Engineering</label>
+                </fieldset>
+
+                <br>
+
+                <!--  Course Level Filter  -->
+                <fieldset>
+                    <legend>Course Level</legend>
+                    <input type="radio" id="lvl-ug" name="level" value="undergraduate">
+                    <label for="lvl-ug">Undergraduate</label><br>
+
+                    <input type="radio" id="lvl-pg" name="level" value="postgraduate">
+                    <label for="lvl-pg">Postgraduate</label>
+                </fieldset>
+
+                <br>
+
+                <!--  Rating Filter (Range Slider)  -->
+                <p>
+                    <label for="rating">Minimum Rating (1-5):</label><br>
+                    <input type="range" id="rating" name="rating" min="1" max="5" step="0.5" value="3">
+                </p>
+
+                <!--  Submit Button  -->
+                <button type="submit">Apply Filters</button>
+            </form>
+        </aside>
+
+        <!--  Main Content: Course List  -->
+        <main>
+            <h2>Available Courses</h2>
+
+            <div>
+
+                <!--  Individual Course Cards  -->
+                <article>
+                    <figure>
+                        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=300&h=200&fit=crop"
+                            alt="Web Development" width="300" height="200">
+                        <figcaption><strong>Web Development</strong></figcaption>
+                    </figure>
+                    <p>Master HTML, CSS, and JS.</p>
+                    <a href="course-detail.html">View Details</a>
+                </article>
+
+                <article>
+                    <figure>
+                        <img src="https://images.unsplash.com/photo-1558494949-ef526b0042a0?w=300&h=200&fit=crop"
+                            alt="Data Structures" width="300" height="200">
+                        <figcaption><strong>Data Structures</strong></figcaption>
+                    </figure>
+                    <p>Optimize your code efficiency.</p>
+                    <a href="course-detail.html">View Details</a>
+                </article>
+
+                <article>
+                    <figure>
+                        <img src="https://images.unsplash.com/photo-1533750516457-a7f992034fec?w=300&h=200&fit=crop"
+                            alt="Digital Marketing" width="300" height="200">
+                        <figcaption><strong>Digital Marketing</strong></figcaption>
+                    </figure>
+                    <p>Reach global audiences.</p>
+                    <a href="course-detail.html">View Details</a>
+                </article>
+
+                <article>
+                    <figure>
+                        <img src="https://images.unsplash.com/photo-1555255707-c07966088b7b?w=300&h=200&fit=crop"
+                            alt="Machine Learning" width="300" height="200">
+                        <figcaption><strong>Machine Learning</strong></figcaption>
+                    </figure>
+                    <p>Build intelligent systems.</p>
+                    <a href="course-detail.html">View Details</a>
+                </article>
+
+                <article>
+                    <figure>
+                        <img src="https://images.unsplash.com/photo-1611974765270-ca1258634369?w=300&h=200&fit=crop"
+                            alt="Microeconomics" width="300" height="200">
+                        <figcaption><strong>Microeconomics</strong></figcaption>
+                    </figure>
+                    <p>Understand market dynamics.</p>
+                    <a href="course-detail.html">View Details</a>
+                </article>
+
+                <article>
+                    <figure>
+                        <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?w=300&h=200&fit=crop"
+                            alt="Creative Writing" width="300" height="200">
+                        <figcaption><strong>Creative Writing</strong></figcaption>
+                    </figure>
+                    <p>Express yourself through text.</p>
+                    <a href="course-detail.html">View Details</a>
+                </article>
+            </div>
+
+            <hr>
+
+            <!--  Course Comparison Table  -->
+            <section>
+                <h3>Course Comparison</h3>
+                <table border="1">
+                    <thead>
+                        <tr>
+                            <th rowspan="2">Feature</th>
+                            <th colspan="3">Course Options</th>
+                        </tr>
+                        <tr>
+                            <th>Web Dev</th>
+                            <th>Data Science</th>
+                            <th>Marketing</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td><strong>Duration</strong></td>
+                            <td>12 Weeks</td>
+                            <td>16 Weeks</td>
+                            <td>8 Weeks</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Level</strong></td>
+                            <td>Beginner</td>
+                            <td>Advanced</td>
+                            <td>Intermediate</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Certification</strong></td>
+                            <td colspan="3">Included for all courses</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Cost</strong></td>
+                            <td>500L.E</td>
+                            <td>800L.E</td>
+                            <td>400L.e</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+        </main>
+    </div>
+
+    <hr>
+
+    <!--  Footer Section  -->
+    <footer>
+        <p>
+            Last Updated: <time datetime="2025-12-02">December 2, 2025</time>
+        </p>
+        <p>&copy; 2025 EduConnect University. All rights reserved.</p>
+
+        <!--  Social Media Links  -->
+        <nav aria-label="Social Media Links">
+            <ul>
+                <li><a href="https://twitter.com" target="_blank" rel="noopener noreferrer">Twitter</a></li>
+                <li><a href="https://facebook.com" target="_blank" rel="noopener noreferrer">Facebook</a></li>
+                <li><a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+            </ul>
+        </nav>
+    </footer>
+
+</body>
+
+</html>

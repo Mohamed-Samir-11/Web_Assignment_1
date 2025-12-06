@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Mohamed">
+    <title>Student Dashboard - EduConnect</title>
+</head>
+
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <a>
+            <img src="../images/logo.png" alt="EduConnect Logo" width="200" height="120">      
+        </a>
+        
+        <h1>EduConnect University</h1>
+        <nav aria-label="Main Navigation">
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="course-catalog.html">Course Catalog</a></li>
+                <li><a href="student-dashboard.html">Student Dashboard</a></li>
+                <li><a href="registration.html">Registration</a></li>
+                <li><a href="contact.html">Contact Me</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <hr>
+
+    <!-- Breadcrumbs -->
+    <nav aria-label="Breadcrumb">
+        <p>
+            <a href="../index.html">Home</a> &gt; <span>Student Dashboard</span>
+        </p>
+    </nav>
+
+    <hr>
+
+    <main>
+        <h2>Welcome back, Alex!</h2>
+
+        <!-- Student Statistics -->
+        <section aria-labelledby="stats-heading">
+            <h3 id="stats-heading">Academic Stats</h3>
+            <dl>
+                <dt>Current GPA:</dt>
+                <dd>3.8</dd>
+
+                <dt>Credits Earned:</dt>
+                <dd>45</dd>
+
+                <dt>Attendance Rate:</dt>
+                <dd>92%</dd>
+            </dl>
+        </section>
+
+        <hr>
+
+        <!-- Current Progress -->
+        <section>
+            <h3>Semester Progress</h3>
+            <label for="sem-progress">Overall Completion:</label>
+            <progress id="sem-progress" value="70" max="100">70%</progress> 70%
+        </section>
+
+        <hr>
+
+        <!-- Enrolled Courses -->
+        <section>
+            <h3>Enrolled Courses</h3>
+
+            <article>
+                <h4>CS101 - Intro to Computer Science</h4>
+                <p>Status: In Progress</p>
+                <p>
+                    Next Assignment: <em>Variables Quiz</em> (Due: Tomorrow)
+                </p>
+                <a href="course-detail.html">Go to Class</a>
+            </article>
+
+            <article>
+                <h4>MATH201 - Linear Algebra</h4>
+                <p>Status: In Progress</p>
+                <p>
+                    Next Assignment: <em>Matrix Multiplication</em> (Due: Friday)
+                </p>
+                <a href="course-detail.html">Go to Class</a>
+            </article>
+
+            <article>
+                <h4>HIST105 - World History</h4>
+                <p>Status: Completed</p>
+                <p>Final Grade: A-</p>
+            </article>
+        </section>
+
+    </main>
+
+    <hr>
+
+    <!-- Footer -->
+    <footer>
+        <p>
+            Last Updated: <time datetime="2025-12-01">December 1, 2025</time>
+        </p>
+        <p>&copy; 2025 EduConnect University. All rights reserved.</p>
+
+        <nav aria-label="Social Media Links">
+            <ul>
+                <li><a href="https://twitter.com" target="_blank" rel="noopener noreferrer">Twitter</a></li>
+                <li><a href="https://facebook.com" target="_blank" rel="noopener noreferrer">Facebook</a></li>
+                <li><a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+            </ul>
+        </nav>
+    </footer>
+
+</body>
+
+</html>
